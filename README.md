@@ -4,7 +4,7 @@ Droid avatars (and Jed), hosted so tools (Slack bots, docs, slides) can referenc
 
 ## Layout
 
-One folder per droid: `r2d2`, `bb8`, `c1-10p`, `b2emo`, `k-2s0`. Each holds four variants:
+One folder per droid: `r2d2`, `bb8`, `c1-10p`, `b2emo`, `k-2s0`, `c-3p0`. Each holds four variants:
 
 | File | What | Size |
 |---|---|---|
@@ -13,7 +13,7 @@ One folder per droid: `r2d2`, `bb8`, `c1-10p`, `b2emo`, `k-2s0`. Each holds four
 | `avatar-512.png` | Resized from `avatar.png` (Slack profile photo size) | 512×512 |
 | `avatar-60.png` | Small icon, resized from `avatar.png` (Slack message icon size) | 60×60 |
 
-`k-2s0/portrait.png` is a full-body portrait at 832×1248 (source size).
+`k-2s0/portrait.png` and `c-3p0/portrait.png` are full-body portraits at 832×1248 (source size).
 
 `jed/` holds a face-only caricature, so it has no `portrait.png`. The other three files are the same sizes as above.
 
